@@ -19,18 +19,18 @@
     "verify": "npm run check && npm run test:scripts && npm run build && npm run test:export"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "eslint": "^10.14.0",
-    "eslint-config-next": "16.4.6",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "16.5.0",
     "fast-glob": "file:../tools/eslint-glob",
     "parse5": "^8.1.1",
     "typescript": "npm:@typescript/typescript6@6.0.2"
